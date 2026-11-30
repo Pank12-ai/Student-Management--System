@@ -1,14 +1,13 @@
 
-Backend/Expressdir/node_modules/
-Frontend/node_modules/
+# Dependencies
+node_modules/
 
 # Environment variables
-Backend/Expressdir/.env
-Frontend/.env
+.env
 
 # Build files
-Frontend/dist/
-Frontend/build/
+dist/
+build/
 
 # Logs
 *.log
