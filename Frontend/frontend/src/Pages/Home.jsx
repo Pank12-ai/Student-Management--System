@@ -12,10 +12,14 @@ function Home(){
 
 
      const navigate = useNavigate();
+     const handleLogout = () => {
+    localStorage.removeItem("token");
+    navigate("/");
+};
    
 
     const [page, setPage] = useState(1);
-const [totalPages, setTotalPages] = useState(1);
+   const [totalPages, setTotalPages] = useState(1);
 
 
     //FETCH STUDENTS
@@ -32,8 +36,6 @@ const [totalPages, setTotalPages] = useState(1);
         page
     }
        })
-
-
 
        setStudents(response.data.students);
        setTotalPages(response.data.totalPages);
@@ -94,7 +96,16 @@ const otherStudents = students.filter(
   return (
   <div className="container mt-4">
 
-    <h2>Students</h2>
+    <div className="d-flex justify-content-between align-items-center mb-4">
+    <h2>Admin Dashboard</h2>
+
+    <button
+        className="btn btn-outline-danger"
+        onClick={handleLogout}
+    >
+        Logout
+    </button>
+</div>
  <Link to="/add-student">
     <button className="btn btn-primary mb-3">
         Add Student
@@ -213,51 +224,56 @@ const otherStudents = students.filter(
     </div>
 
 </div>
-    <table className="table table-bordered">
-      <thead>
+    
+<table className="table table-bordered">
+    <thead>
         <tr>
-          <th>Name</th>
-          <th>Email</th>
-          <th>Course</th>
-          <th>Semester</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Course</th>
+            <th>Semester</th>
+            <th>Actions</th>
         </tr>
-      </thead>
+    </thead>
 
-      <tbody>
-
+    <tbody>
         {students.map((student) => (
+            <tr key={student._id}>
+                <td>{student.user?.name || student.name || "N/A"}</td>
+                <td>{student.user?.email || student.email || "N/A"}</td>
+                
+                <td>{student.age}</td>
+                <td>{student.course}</td>
+                <td>{student.semester}</td>
 
-          <tr key={student._id}>
-            <td>{student.name}</td>
-            <td>{student.email}</td>
-            <td>{student.course}</td>
-            <td>{student.semester}</td>
+                <td>
+                    <button
+                        className="btn btn-info btn-sm me-2"
+                        onClick={() => navigate(`/student/${student._id}`)}
+                    >
+                        View
+                    </button>
 
-             <td>
-              {/* view button */}
-  <button  className="btn btn-info btn-sm me-2"
-    onClick={() => navigate(`/student/${student._id}`)}>
-    View
-  </button>
+                    <button
+                        className="btn btn-warning btn-sm me-2"
+                        onClick={() => navigate(`/edit-student/${student._id}`)}
+                    >
+                        Edit
+                    </button>
 
-             {/* edit button  */}
-              <button className="btn btn-warning btn-sm me-2"
-               onClick={() => navigate(`/edit-student/${student._id}`)}
-              >
-                Edit
-              </button>
-
-          {/* delete button */}
-              <button className="btn btn-danger btn-sm"        onClick={() => deleteStudent(student._id)}>
-                Delete
-              </button>
-            </td>
-          </tr>
-
+                    <button
+                        className="btn btn-danger btn-sm"
+                        onClick={() => deleteStudent(student._id)}
+                    >
+                        Delete
+                    </button>
+                </td>
+            </tr>
         ))}
+    </tbody>
+</table>
 
-      </tbody>
-    </table>
 
     <div className="d-flex justify-content-between align-items-center mt-3">
 

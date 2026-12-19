@@ -18,4 +18,4 @@ function AdminRoute({ children }) {
     return children;
 }
 
-export default AdminRoute;
+export default AdminRoute;  

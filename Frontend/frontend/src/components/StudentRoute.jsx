@@ -1,21 +1,23 @@
+
 import { Navigate } from "react-router-dom";
-import { useAuth } from "../context/Authcontext"; 
+import { useAuth } from "../context/Authcontext";
 
 function StudentRoute({ children }) {
+  const { user, loading } = useAuth();
 
-    const { Student, loading } = useAuth();
+  if (loading) {
+    return <h3>Loading...</h3>;
+  }
 
-    if (loading) return <h3>Loading...</h3>;
+  if (!user) {
+    return <Navigate to="/login" replace />;
+  }
 
-    if (!Student) {
-        return <Navigate to="/login" />;
-    }
+  if (user.role !== "student") {
+    return <Navigate to="/" replace />;
+  }
 
-    if (user.role !== "Student") {
-        return <Navigate to="/" replace />;
-    }
-
-    return children;
+  return children;
 }
 
-export default StudentRoute; 
+export default StudentRoute;

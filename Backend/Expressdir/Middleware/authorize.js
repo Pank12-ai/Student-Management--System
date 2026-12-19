@@ -1,12 +1,14 @@
-const authorize=(role)=>{
-return (req,res,next)=>{
-   if(req.user.role!=role){
-    return res.status(403).json({
-        message:"Access denied.Admin Only"
-    })
 
-   }
-   next();
- }
-}
-module.exports=authorize ;
+const authorize = (...roles) => {
+  return (req, res, next) => {
+    if (!roles.includes(req.user.role)) {
+      return res.status(403).json({
+        message: "Access denied. You don't have permission."
+      });
+    }
+
+    next();
+  };
+};
+
+module.exports = authorize;

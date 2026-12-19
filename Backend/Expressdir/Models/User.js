@@ -26,7 +26,15 @@ const userSchema=new mongoose.Schema({
             message:"role must be admin or student"
         }
      },
+     resetPasswordToken: {
+  type: String,
+  default: null
+},
+resetPasswordExpires: {
+  type: Date,
+  default: null
+}
     
     }
 )
-module.exports = mongoose.model("student", userSchema);
+module.exports = mongoose.model("User", userSchema);

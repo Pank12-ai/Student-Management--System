@@ -40,9 +40,7 @@ function ViewStudent() {
 
                 <div className="card-body">
 
-                    <p><strong>Name :</strong> {student.name}</p>
-
-                    <p><strong>Email :</strong> {student.email}</p>
+                   
 
                     <p><strong>Roll No :</strong> {student.rollNo}</p>
 
@@ -52,11 +50,11 @@ function ViewStudent() {
 
                     <p><strong>Gender :</strong> {student.gender}</p>
 
-                    <p><strong>Age :</strong> {student.Age}</p>
+                    <p><strong>Age :</strong> {student.age}</p>
 
                     <button
                         className="btn btn-secondary"
-                        onClick={() => navigate("/")}
+                        onClick={() => navigate("/home")}
                     >
                         Back
                     </button>

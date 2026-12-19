@@ -33,7 +33,7 @@ function AddStudent() {
 
             alert("Student Added Successfully");
 
-            navigate("/");
+            navigate("/home");
 
         } catch (err) {
             console.log(err.response?.data);
@@ -108,7 +108,7 @@ function AddStudent() {
 
                 <input
                     type="number"
-                    name="Age"
+                    name="age"
                     placeholder=" Enter age"
                     className="form-control mb-3"
                     onChange={handleChange}
