@@ -32,15 +32,19 @@ Administrators can manage student records, while students can access and update 
 
 ## 📸 Screenshots
 
-Add screenshots of your actual application here.
+### Register Page
+![Registration Page](Regster_Page.png)
+### Login Page
+![Login Page](Login.png)
 
-| Login Page | Admin Dashboard |
-|---|---|
-| Add screenshot here | Add screenshot here |
+### Admin Dashboard
+![Admin Dashboard](Admin_dashboard.png)
 
-| Student Dashboard | AI Career Analysis |
-|---|---|
-| Add screenshot here | Add screenshot here |
+### Student Dashboard
+![Student Dashboard](User_dashboard.png)
+
+### AI Career Analysis
+![AI Career Analysis](Career_analysis.png)
 
 ## 📁 Project Structure
 
