@@ -1,35 +1,149 @@
-# Student Management System
+# 🎓 AI-Powered Student Management System
 
-A full-stack Student Management System built using the MERN stack. The application provides secure authentication and role-based authorization for managing student records efficiently.
+A full-stack web application built using the MERN stack to manage student records, handle authentication, and provide AI-powered career guidance based on students' skills and career goals.
 
----
+## 🚀 About the Project
 
+The **AI-Powered Student Management System** is designed to simplify student data management through role-based dashboards and secure authentication.
 
+Administrators can manage student records, while students can access and update their profiles and explore AI-powered career recommendations based on their skills and future goals.
 
-## 🚀 Features
+## ✨ Key Features
 
-### Authentication & Authorization
-- User Registration
-- User Login
-- JWT Authentication
-- Authentication Middleware
-- Role-Based Authorization (Admin & Student)
+- 🔐 **Secure Authentication** – User registration and login with JWT-based authentication.
+- 👥 **Role-Based Authorization** – Separate access and dashboards for Admin and Student roles.
+- 📊 **Admin Dashboard** – Manage, view, add, edit, and delete student records.
+- 👤 **Student Dashboard** – View and update personal and academic information.
+- 🔑 **Password Recovery** – Forgot password and reset password functionality.
+- 🤖 **AI Career Guidance** – Get career analysis and recommendations based on skills and career goals.
+- 🔍 **Student Management** – Search, filter, and manage student information.
 
-### Student Management
-- Create Student
-- Read Student
-- Update Student
-- Delete Student
+## 🛠️ Tech Stack
 
-### Dashboard
-- Admin Dashboard
-- User Dashboard
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML, CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JWT |
+| AI Integration | Google Gemini API |
+| API Communication | Axios |
+| Development Tools | VS Code, Git, GitHub |
 
-### Additional Features
-- Search Students
-- Filter Students
-- Pagination
+## 📸 Screenshots
+
+Add screenshots of your actual application here.
+
+| Login Page | Admin Dashboard |
+|---|---|
+| Add screenshot here | Add screenshot here |
+
+| Student Dashboard | AI Career Analysis |
+|---|---|
+| Add screenshot here | Add screenshot here |
+
+## 📁 Project Structure
+
+```text
+Student-Management-System/
+│
+├── Backend/
+│   └── Expressdir/
+│       ├── Controllers/
+│       ├── Middleware/
+│       ├── Models/
+│       ├── Routes/
+│       ├── Services/
+│       ├── index.js
+│       └── package.json
+│
+├── Frontend/
+│   └── frontend/
+│       ├── src/
+│       │   ├── components/
+│       │   ├── Pages/
+│       │   ├── services/
+│       │   └── App.jsx
+│       └── package.json
+│
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Pank12-ai/Student-Management--System.git
+```
+
+```bash
+cd Student-Management--System
+```
+
+### 2. Setup Backend
+
+```bash
+cd Backend/Expressdir
+npm install
+```
+
+Create a `.env` file inside `Backend/Expressdir` and configure the required environment variables:
+
+```env
+PORT=3000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+```
+
+Add other required API and email credentials according to your backend configuration.
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### 3. Setup Frontend
+
+Open another terminal:
+
+```bash
+cd Frontend/frontend
+npm install
+npm run dev
+```
+
+The frontend will run on:
+
+```text
+http://localhost:5173
+```
+
+The backend will run on:
+
+```text
+http://localhost:3000
+```
+
+## 🔒 Security
+
+- Environment variables are stored in `.env`.
+- Sensitive credentials should never be committed to GitHub.
+- JWT authentication is used to protect authorized routes.
+- Role-based middleware restricts access to protected resources.
+
+## 🎯 Project Objective
+
+This project demonstrates practical implementation of full-stack web development concepts, including REST APIs, database integration, authentication, authorization, CRUD operations, and AI integration.
 
 ## 👨‍💻 Author
 
-Pankaj Kumar
+**Pankaj Kumar**
+
+- GitHub: [Pank12-ai](https://github.com/Pank12-ai)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/pankaj-kumar-40073a215/)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
