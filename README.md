@@ -147,6 +147,12 @@ This project demonstrates practical implementation of full-stack web development
 
 - GitHub: [Pank12-ai](https://github.com/Pank12-ai)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/pankaj-kumar-40073a215/)
+- ---
+
+## 🚀 Live Demo
+
+- **Frontend:** [Click Here](https://student-management-frontend-dusky-eta.vercel.app/)
+- **Backend:** [API Server](https://student-management-backend-fuyl.onrender.com)
 
 ---
 
