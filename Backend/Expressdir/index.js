@@ -13,7 +13,7 @@ const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
 
-const studentRoutes = require("./Routes/StudentRoutes");
+const studentRoutes = require("./Routes/studentRoutes");
 const authRoutes = require("./Routes/authRoutes");
 const aiRoutes = require("./Routes/aiRoutes");
 
