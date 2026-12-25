@@ -33,9 +33,9 @@ Administrators can manage student records, while students can access and update 
 ## 📸 Screenshots
 
 ### Register Page
-![Registration Page](Regster_Page.png)
+![Registration Page](Register_Page.png)
 ### Login Page
-![Login Page](Login.png)
+![Login Page](Login_Page.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](Admin_dashboard.png)
@@ -44,7 +44,7 @@ Administrators can manage student records, while students can access and update 
 ![Student Dashboard](User_dashboard.png)
 
 ### AI Career Analysis
-![AI Career Analysis](Career_analysis.png)
+![AI Career Analysis](Career_Analysis.png)
 
 ## 📁 Project Structure
 
